@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgendoMed - Agenda de Consultas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>✚ AgendoMed</h1>
+        <p>Sua saúde organizada em um só lugar!</p>
+    </header>
+
+    <main>
+        <section class="formulario">
+            <h2>Agendar consulta</h2>
+
+            <form id="formConsulta">
+                <label>Nome do paciente:</label>
+                <input type="text" id="paciente" placeholder="Digite seu nome" required>
+
+                <label>Nome do médico:</label>
+                <input type="text" id="medico" placeholder="Nome do médico" required>
+
+                <label>Data da consulta:</label>
+                <input type="date" id="data" required>
+
+                <label>Horário:</label>
+                <input type="time" id="horario" required>
+
+                <button type="submit">Agendar consulta</button>
+            </form>
+        </section>
+
+        <section class="consultas">
+            <h2>Consultas agendadas</h2>
+            <div id="listaConsultas">
+                <p>Nenhuma consulta agendada.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 AgendoMed - Projeto acadêmico</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
