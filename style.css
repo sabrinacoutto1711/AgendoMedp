@@ -1,0 +1,104 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef6f8;
+    color: #263746;
+}
+
+header {
+    background-color: #176b87;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+main {
+    width: 90%;
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+.formulario, .consultas {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #00000012;
+}
+
+h2 {
+    color: #176b87;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+input {
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+button {
+    background-color: #176b87;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #104b61;
+}
+
+.consulta {
+    background-color: #f2f8fa;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-left: 4px solid #35a99a;
+    border-radius: 7px;
+}
+
+.consulta p {
+    margin-top: 7px;
+}
+
+.excluir {
+    background-color: #c94b4b;
+    margin-top: 12px;
+    padding: 8px 12px;
+    font-size: 13px;
+}
+
+.excluir:hover {
+    background-color: #a52e2e;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #687984;
+}
